@@ -1,1 +1,1 @@
-欢迎阅读华为云DDNS脚本的Wiki
+# 欢迎阅读华为云DDNS脚本的Wiki
